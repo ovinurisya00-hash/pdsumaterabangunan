@@ -7,7 +7,7 @@ https://pdsumaterabangunan.my.id
 
 ### Akun Demo
 * **Admin:** `admin` / `majuterus`
-* **Penagih:** `PT NAVORI` / `terserah`
+* **Penagih:** `PT MAJU MUNDUR` / `terserah`
 
 ### Fitur Aplikasi
 * **Admin:** Kelola data perusahaan mitra (akun penagih), atur jadwal penagihan faktur & giro, serta cek riwayat dan verifikasi kwitansi.
